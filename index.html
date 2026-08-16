@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feiticeiros &amp; Maldições — Domínio Digital</title>
+  <meta name="description" content="Compêndio interativo, galeria 3D e criador de personagens para o RPG Feiticeiros e Maldições." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="cursed-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand" data-route="home" role="button" tabindex="0">
+      <span class="brand-mark">呪</span>
+      <span class="brand-text">
+        <strong>Feiticeiros &amp; Maldições</strong>
+        <small>Domínio Digital</small>
+      </span>
+    </div>
+    <nav class="mainnav">
+      <button class="navlink" data-route="home">Início</button>
+      <button class="navlink" data-route="gallery">Galeria 3D</button>
+      <button class="navlink" data-route="story">Modo História</button>
+      <button class="navlink" data-route="compendium">Compêndio</button>
+      <button class="navlink" data-route="creator">Criar Personagem</button>
+      <button class="navlink" data-route="sheets">Minhas Fichas</button>
+      <button class="navlink" data-route="multiplayer">Multiplayer</button>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+  </header>
+
+  <main id="app"><!-- views injetadas aqui --></main>
+
+  <footer class="sitefoot">
+    <span>Sistema por <strong>Setsugiri</strong> · Adaptação de Jujutsu Kaisen (Gege Akutami)</span>
+    <span class="muted">Projeto sem fins lucrativos · Domínio Digital v1</span>
+  </footer>
+
+  <!-- Three.js (UMD, funciona em file://) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+
+  <!-- Dados -->
+  <script src="js/data/rules.js"></script>
+  <script src="js/data/techniques.js"></script>
+  <script src="js/data/characters.js"></script>
+  <script src="js/data/models3d.js"></script>
+  <script src="js/data/enemies.js"></script>
+  <script src="js/data/story.js"></script>
+  <script src="js/data/invocations.js"></script>
+  <script src="js/data/loot.js"></script>
+
+  <!-- Motor -->
+  <script src="js/dice.js"></script>
+  <script src="js/progression.js"></script>
+  <script src="js/portraits.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/combat.js"></script>
+  <script src="js/diceTray.js"></script>
+
+  <!-- Telas -->
+  <script src="js/gallery3d.js"></script>
+  <script src="js/compendium.js"></script>
+  <script src="js/creator.js"></script>
+  <script src="js/sheet.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/multiplayer.js"></script>
+
+  <!-- App principal (por último) -->
+  <script src="js/app.js"></script>
+</body>
+</html>
